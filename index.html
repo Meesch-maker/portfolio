@@ -200,6 +200,17 @@ footer{padding-block:24px 40px}
 .sw-go:hover{background:var(--link);border-color:var(--link);color:#fff}
 @media (max-width:760px){.sw-grid{grid-template-columns:minmax(0,1fr)}}
 
+/* murals */
+.murals{padding-block:clamp(48px,7vw,88px)}
+.mural-lede{font-size:17px;margin:-8px 0 24px}
+.mural-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.6vw,18px);max-width:900px}
+.mural-grid .tile{margin:0}
+.mural-grid .tile img{aspect-ratio:3/4;object-fit:cover;filter:none}
+.mural-grid .cap{display:none!important}
+.shower-pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-width:0}
+.shower-pics .tile{margin:0}
+.shower-pics .tile img{aspect-ratio:3/4;object-fit:cover;filter:none}
+
 /* building */
 .build{padding-block:clamp(48px,7vw,88px);border-top:1px solid var(--rule)}
 .build-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,48px)}
@@ -210,12 +221,12 @@ footer{padding-block:24px 40px}
 .shower{margin-top:clamp(40px,6vw,72px);padding-top:20px;border-top:2px solid var(--graphite);display:grid;gap:16px}
 .shower-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
 .shower-head h3{font-size:clamp(34px,5vw,56px);margin-top:6px}
-.shower-intro{display:grid;grid-template-columns:1fr 260px;gap:24px;align-items:start}
+.shower-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:24px;align-items:start}
 .shower-text{display:grid;gap:14px;min-width:0}
 .shower-photo{width:100%;margin:0}
 @media (max-width:620px){.shower-intro{grid-template-columns:1fr}}
 .shower-photo img{aspect-ratio:4/3;object-fit:cover}
-.shower-lede{font-size:17px}
+.shower-lede{text-wrap:pretty;font-size:17px}
 .sh-specs{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;padding:0;list-style:none;font:13px/1.5 var(--f-mono);color:var(--lead)}
 .sh-specs b{color:var(--graphite);font-weight:500}
 .sh-viewer{display:grid;gap:12px}
@@ -261,7 +272,7 @@ footer{padding-block:24px 40px}
       <div class="intro">
         <p class="pitch">I build with my hands and with code, and I'd love to do both in the mountains.</p>
         <div class="facts">
-          <span><b>Skills</b> Carpentry · Projection mapping · Design · Photography · Web &amp; code · Music</span>
+          <span><b>Skills</b> Carpentry · Murals · Projection mapping · Design · Photography · Web &amp; code · Music</span>
           <span><b>Language</b> English (fluent)</span>
           <span><b>From</b> Portland, Oregon, US</span>
         </div>
@@ -318,6 +329,20 @@ footer{padding-block:24px 40px}
       </figure>
     </div>
     <p class="light-line">Projection mapping with my own software: colour, pattern and imagery fitted to the architecture of a room, run live on a projector.</p>
+  </div>
+</section>
+
+<section class="murals" id="murals" aria-labelledby="mural-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="mural-h">Murals</h2>
+      <span class="label">1 mural</span>
+    </div>
+    <p class="mural-lede">A giant octopus, painted by hand on the wall of the bathroom I built.</p>
+    <div class="mural-grid">
+      <button class="tile" data-full="img/mural_octopus.jpg"><img loading="lazy" src="img/t_mural_octopus.jpg" alt="Finished mural of a large reddish-brown octopus with a glowing yellow eye and curling, sucker-covered tentacles, painted on a rough plaster wall beside a framed world map"><div class="cap"><b>Octopus, finished</b></div></button>
+      <button class="tile" data-full="img/mural_painting.jpg"><img loading="lazy" src="img/t_mural_painting.jpg" alt="Mitchell in a denim jacket and apron painting the octopus's yellow eye with a brush"><div class="cap"><b>Painting the eye</b></div></button>
+    </div>
   </div>
 </section>
 
@@ -395,7 +420,10 @@ footer{padding-block:24px 40px}
         <li>Joists <b>95 mm @ 300 mm</b></li>
       </ul>
         </div>
-        <button class="tile shower-photo" data-full="img/IMG_4418.jpg"><img loading="lazy" src="img/t_IMG_4418.jpg" alt="Bathroom under construction with timber joists on posts across a concrete slab, levelled with a spirit level"><div class="cap"><b>On site: the joists going in</b><span>photo</span></div></button>
+        <div class="shower-pics">
+          <button class="tile" data-full="img/IMG_4418.jpg"><img loading="lazy" src="img/t_IMG_4418.jpg" alt="Bathroom under construction with timber joists on posts across a concrete slab, levelled with a spirit level"><div class="cap"><b>During</b></div></button>
+          <button class="tile" data-full="img/bath_finished.jpg"><img loading="lazy" src="img/t_bath_finished.jpg" alt="The finished bathroom: a glass corner shower on a raised wooden platform with angled steps, a patchwork reclaimed-wood floor, and a large painted octopus mural on the wall beside the toilet"><div class="cap"><b>Finished</b></div></button>
+        </div>
       </div>
 
       <div class="sh-viewer">
@@ -456,7 +484,7 @@ footer{padding-block:24px 40px}
         <button class="btn" id="copy" type="button">Copy email</button>
       </div>
     </div>
-    <p>Open to commissions, collaborations and building projects. Get in touch about anything you'd like built, drawn or lit up.</p>
+    <p>Open to mural commissions, collaborations and building projects. Get in touch about anything you'd like built, painted or lit up.</p>
   </div>
 </section>
 

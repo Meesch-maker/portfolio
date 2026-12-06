@@ -203,10 +203,15 @@ footer{padding-block:24px 40px}
 /* murals */
 .murals{padding-block:clamp(48px,7vw,88px)}
 .mural-lede{font-size:17px;margin:-8px 0 24px}
-.mural-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.6vw,18px);max-width:900px}
-.mural-grid .tile{margin:0}
-.mural-grid .tile img{aspect-ratio:3/4;object-fit:cover;filter:none}
-.mural-grid .cap{display:none!important}
+.mural-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px)}
+.step{margin:0;display:grid;gap:8px;min-width:0}
+.step .tile{margin:0}
+.step .tile img,.vidtile video{width:100%;display:block;aspect-ratio:3/4;object-fit:cover;filter:none;border-radius:2px}
+.vidtile video{background:#000}
+.step .cap{display:none!important}
+.step figcaption{display:flex;align-items:baseline;gap:8px;font-size:14px;font-weight:600}
+.step figcaption span{font:500 12px/1 var(--f-mono);color:var(--link)}
+@media (max-width:640px){.mural-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .shower-pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-width:0}
 .shower-pics .tile{margin:0}
 .shower-pics .tile img{aspect-ratio:3/4;object-fit:cover;filter:none}
@@ -336,12 +341,16 @@ footer{padding-block:24px 40px}
   <div class="wrap">
     <div class="sec-head">
       <h2 id="mural-h">Murals</h2>
-      <span class="label">1 mural</span>
+      <span class="label">1 mural · 6 steps</span>
     </div>
-    <p class="mural-lede">A giant octopus, painted by hand on the wall of the bathroom I built.</p>
+    <p class="mural-lede">A giant octopus for the bathroom I built. I sketched it over a photo of the wall, worked out the colours digitally, projected the design onto the wall, then painted it by hand.</p>
     <div class="mural-grid">
-      <button class="tile" data-full="img/mural_octopus.jpg"><img loading="lazy" src="img/t_mural_octopus.jpg" alt="Finished mural of a large reddish-brown octopus with a glowing yellow eye and curling, sucker-covered tentacles, painted on a rough plaster wall beside a framed world map"><div class="cap"><b>Octopus, finished</b></div></button>
-      <button class="tile" data-full="img/mural_painting.jpg"><img loading="lazy" src="img/t_mural_painting.jpg" alt="Mitchell in a denim jacket and apron painting the octopus's yellow eye with a brush"><div class="cap"><b>Painting the eye</b></div></button>
+      <figure class="step"><button class="tile" data-full="img/mural_sketch.jpg"><img loading="lazy" src="img/t_mural_sketch.jpg" alt="Line sketch of a coiling octopus drawn digitally over a photo of the bare bathroom wall"><div class="cap"><b>Sketch over a photo</b></div></button><figcaption><span>1</span>Sketch over a photo</figcaption></figure>
+      <figure class="step"><button class="tile" data-full="img/mural_colour.jpg"><img loading="lazy" src="img/t_mural_colour.jpg" alt="Digital colour study of the octopus in reddish brown with a yellow eye, laid over the photo of the wall"><div class="cap"><b>Colour study</b></div></button><figcaption><span>2</span>Colour study</figcaption></figure>
+      <figure class="step"><button class="tile" data-full="img/mural_projected.jpg"><img loading="lazy" src="img/t_mural_projected.jpg" alt="The octopus design projected onto the real bathroom wall in the dark, beside the toilet and framed map"><div class="cap"><b>Projected onto the wall</b></div></button><figcaption><span>3</span>Projected onto the wall</figcaption></figure>
+      <figure class="step"><div class="vidtile"><video src="img/mural_timelapse.mp4" poster="img/poster_timelapse.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Timelapse video: Mitchell blocking in the octopus shape on the wall in reddish brown paint"></video></div><figcaption><span>4</span>Blocking in · timelapse</figcaption></figure>
+      <figure class="step"><button class="tile" data-full="img/mural_painting.jpg"><img loading="lazy" src="img/t_mural_painting.jpg" alt="Mitchell in a denim jacket and apron painting the octopus's yellow eye with a brush"><div class="cap"><b>Details</b></div></button><figcaption><span>5</span>Details</figcaption></figure>
+      <figure class="step"><button class="tile" data-full="img/mural_octopus.jpg"><img loading="lazy" src="img/t_mural_octopus.jpg" alt="Finished mural of a large reddish-brown octopus with a glowing yellow eye and curling, sucker-covered tentacles, painted on a rough plaster wall beside a framed world map"><div class="cap"><b>Finished</b></div></button><figcaption><span>6</span>Finished</figcaption></figure>
     </div>
   </div>
 </section>

@@ -201,17 +201,36 @@ footer{padding-block:24px 40px}
 @media (max-width:760px){.sw-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* murals */
-.murals{padding-block:clamp(48px,7vw,88px)}
-.mural-lede{font-size:17px;margin:-8px 0 24px}
-.mural-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px)}
-.step{margin:0;display:grid;gap:8px;min-width:0}
+.murals{padding-block:clamp(48px,7vw,88px);border-top:1px solid var(--rule)}
+.mural-top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.mural-result{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.4vw,16px)}
+.step{margin:0;display:grid;gap:8px;min-width:0;align-content:start}
 .step .tile{margin:0}
 .step .tile img,.vidtile video{width:100%;display:block;aspect-ratio:3/4;object-fit:cover;filter:none;border-radius:2px}
 .vidtile video{background:#000}
 .step .cap{display:none!important}
 .step figcaption{display:flex;align-items:baseline;gap:8px;font-size:14px;font-weight:600}
 .step figcaption span{font:500 12px/1 var(--f-mono);color:var(--link)}
-@media (max-width:640px){.mural-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.howto{display:grid;gap:16px;align-content:start;min-width:0}
+.mural-lede{font-size:18px;line-height:1.5;text-wrap:pretty}
+.howto h3{font-size:clamp(28px,3vw,38px);margin-top:6px}
+.howto-steps{list-style:none;margin:0;padding:0;display:grid;counter-reset:h;border-top:1px solid var(--rule)}
+.howto-steps li{counter-increment:h;display:grid;grid-template-columns:28px minmax(0,1fr);padding:12px 0;border-bottom:1px solid var(--rule);font-size:15.5px;color:var(--lead)}
+.howto-steps li::before{content:counter(h);grid-row:span 2;font:500 13px/1.6 var(--f-mono);color:var(--link)}
+.howto-steps li b{color:var(--graphite);font-weight:600}
+.howto-go{justify-self:start;text-decoration:none;padding:13px 18px;margin-top:4px;background:var(--graphite);color:var(--paper)}
+.howto-go:hover{background:var(--link);border-color:var(--link);color:#fff}
+.mural-plan{margin-top:clamp(32px,4vw,52px);display:grid;gap:14px}
+.plan-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,16px)}
+.reviews{padding-block:clamp(48px,7vw,80px);background:var(--paper-2);border-top:1px solid var(--rule)}
+.rev-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px)}
+.rev{margin:0;display:grid;gap:14px;align-content:start;padding:clamp(20px,2.6vw,32px);background:var(--paper);border:1px solid var(--rule);min-width:0}
+.stars{color:#E2A320;letter-spacing:2px;font-size:16px}
+.rev blockquote{margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.5;text-wrap:pretty}
+.rev figcaption{display:grid;gap:2px;font-size:14px}
+.rev figcaption span{font:12px/1.5 var(--f-mono);color:var(--lead)}
+@media (max-width:900px){.mural-top{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rev-grid{grid-template-columns:minmax(0,1fr)}}
 .shower-pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-width:0}
 .shower-pics .tile{margin:0}
 .shower-pics .tile img{aspect-ratio:3/4;object-fit:cover;filter:none}
@@ -278,7 +297,6 @@ footer{padding-block:24px 40px}
         <p class="pitch">I build with my hands and with code, and I'd love to do both in the mountains.</p>
         <div class="facts">
           <span><b>Skills</b> Carpentry · Murals · Projection mapping · Design · Photography · Web &amp; code · Music</span>
-          <span><b>Language</b> English (fluent)</span>
           <span><b>From</b> Portland, Oregon, US</span>
         </div>
       </div>
@@ -288,6 +306,63 @@ footer{padding-block:24px 40px}
     </figure>
   </div>
 </header>
+
+<section class="murals" id="murals" aria-labelledby="mural-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="mural-h">Octopus mural</h2>
+      <span class="label">Hand-painted · bathroom wall</span>
+    </div>
+    <div class="mural-top">
+      <div class="mural-result">
+        <figure class="step"><button class="tile" data-full="img/mural_octopus.jpg"><img loading="lazy" src="img/t_mural_octopus.jpg" alt="Finished mural of a large reddish-brown octopus with a glowing yellow eye and curling, sucker-covered tentacles, painted on a rough plaster wall beside a framed world map"><div class="cap"><b>Finished</b></div></button><figcaption>Finished</figcaption></figure>
+        <figure class="step"><div class="vidtile"><video src="img/mural_lines.mp4" poster="img/poster_lines.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Timelapse video: Mitchell painting the first outlines of the octopus onto the wall with a brush"></video></div><figcaption>Laying down the lines · timelapse</figcaption></figure>
+      </div>
+      <div class="howto">
+        <p class="mural-lede">A giant octopus for a bathroom I built, planned over a photo of the wall and projected full size before I painted it by hand.</p>
+        <h3>How a mural works</h3>
+        <ol class="howto-steps">
+          <li><b>Send a photo of your wall.</b> Any phone photo, straight on, is enough to start.</li>
+          <li><b>I sketch the design over it.</b> You see the idea and colours on your actual wall before anything is decided.</li>
+          <li><b>I project it full size.</b> Using my own projection software, the design goes up on the wall so you can check scale and placement in person.</li>
+          <li><b>I paint it.</b> Traced from the projection, then painted by hand.</li>
+        </ol>
+        <a class="btn howto-go" href="#contact">Send me a photo of your wall</a>
+      </div>
+    </div>
+    <div class="mural-plan">
+      <div class="label">How the octopus was planned</div>
+      <div class="plan-grid">
+        <figure class="step"><button class="tile" data-full="img/mural_sketch.jpg"><img loading="lazy" src="img/t_mural_sketch.jpg" alt="Line sketch of a coiling octopus drawn digitally over a photo of the bare bathroom wall"><div class="cap"><b>Sketch over a photo</b></div></button><figcaption><span>1</span>Sketch over a photo</figcaption></figure>
+        <figure class="step"><button class="tile" data-full="img/mural_colour.jpg"><img loading="lazy" src="img/t_mural_colour.jpg" alt="Digital colour study of the octopus in reddish brown with a yellow eye, laid over the photo of the wall"><div class="cap"><b>Colour study</b></div></button><figcaption><span>2</span>Colour study</figcaption></figure>
+        <figure class="step"><button class="tile" data-full="img/mural_projected.jpg"><img loading="lazy" src="img/t_mural_projected.jpg" alt="The octopus design projected onto the real bathroom wall in the dark, beside the toilet and framed map"><div class="cap"><b>Projected onto the wall</b></div></button><figcaption><span>3</span>Projected onto the wall</figcaption></figure>
+        <figure class="step"><button class="tile" data-full="img/mural_painting.jpg"><img loading="lazy" src="img/t_mural_painting.jpg" alt="Mitchell in a denim jacket and apron painting the octopus's yellow eye with a brush"><div class="cap"><b>Painting the details</b></div></button><figcaption><span>4</span>Painting the details</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="rev-h">What hosts say</h2>
+      <span class="label">2 reviews · Worldpackers</span>
+    </div>
+    <div class="rev-grid">
+      <figure class="rev">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>“He brought extensive knowledge of woodworking and decoration and not only delivered great work but helped to manage others, project manage the workflow and optimise our working space. … Everything he has done has been highly considered and of the highest quality.”</blockquote>
+        <figcaption><b>The Astralship Phoenix</b><span>Caernarfon, UK · Sep–Nov 2026</span></figcaption>
+      </figure>
+      <figure class="rev">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>“Mitchell managed every task and interaction faultlessly, enthusiastically, and without drama, 90 days in a row. He became invaluable the moment he arrived and left a huge hole in our team when he left.”</blockquote>
+        <figcaption><b>Playworking, Active Coliving</b><span>Đuraševići, Montenegro · Jun–Sep 2026</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 
 <section class="photo" id="photo" aria-labelledby="photo-h">
   <div class="wrap">
@@ -334,24 +409,6 @@ footer{padding-block:24px 40px}
       </figure>
     </div>
     <p class="light-line">Projection mapping with my own software: colour, pattern and imagery fitted to the architecture of a room, run live on a projector.</p>
-  </div>
-</section>
-
-<section class="murals" id="murals" aria-labelledby="mural-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="mural-h">Murals</h2>
-      <span class="label">1 mural · 6 steps</span>
-    </div>
-    <p class="mural-lede">A giant octopus for the bathroom I built. I sketched it over a photo of the wall, worked out the colours digitally, projected the design onto the wall, then painted it by hand.</p>
-    <div class="mural-grid">
-      <figure class="step"><button class="tile" data-full="img/mural_sketch.jpg"><img loading="lazy" src="img/t_mural_sketch.jpg" alt="Line sketch of a coiling octopus drawn digitally over a photo of the bare bathroom wall"><div class="cap"><b>Sketch over a photo</b></div></button><figcaption><span>1</span>Sketch over a photo</figcaption></figure>
-      <figure class="step"><button class="tile" data-full="img/mural_colour.jpg"><img loading="lazy" src="img/t_mural_colour.jpg" alt="Digital colour study of the octopus in reddish brown with a yellow eye, laid over the photo of the wall"><div class="cap"><b>Colour study</b></div></button><figcaption><span>2</span>Colour study</figcaption></figure>
-      <figure class="step"><button class="tile" data-full="img/mural_projected.jpg"><img loading="lazy" src="img/t_mural_projected.jpg" alt="The octopus design projected onto the real bathroom wall in the dark, beside the toilet and framed map"><div class="cap"><b>Projected onto the wall</b></div></button><figcaption><span>3</span>Projected onto the wall</figcaption></figure>
-      <figure class="step"><div class="vidtile"><video src="img/mural_lines.mp4" poster="img/poster_lines.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Timelapse video: Mitchell painting the first outlines of the octopus onto the wall with a brush"></video></div><figcaption><span>4</span>Laying down the lines · timelapse</figcaption></figure>
-      <figure class="step"><button class="tile" data-full="img/mural_painting.jpg"><img loading="lazy" src="img/t_mural_painting.jpg" alt="Mitchell in a denim jacket and apron painting the octopus's yellow eye with a brush"><div class="cap"><b>Details</b></div></button><figcaption><span>5</span>Details</figcaption></figure>
-      <figure class="step"><button class="tile" data-full="img/mural_octopus.jpg"><img loading="lazy" src="img/t_mural_octopus.jpg" alt="Finished mural of a large reddish-brown octopus with a glowing yellow eye and curling, sucker-covered tentacles, painted on a rough plaster wall beside a framed world map"><div class="cap"><b>Finished</b></div></button><figcaption><span>6</span>Finished</figcaption></figure>
-    </div>
   </div>
 </section>
 
@@ -484,7 +541,7 @@ footer{padding-block:24px 40px}
   </div>
 </section>
 
-<section class="contact" aria-labelledby="contact-h">
+<section class="contact" id="contact" aria-labelledby="contact-h">
   <div class="wrap contact-grid">
     <div>
       <h2 id="contact-h">Let's talk</h2>

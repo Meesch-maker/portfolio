@@ -235,6 +235,11 @@ footer{padding-block:24px 40px}
 .shower-pics .tile{margin:0}
 .shower-pics .tile img{aspect-ratio:3/4;object-fit:cover;filter:none}
 
+.rooms{margin-top:clamp(32px,4vw,48px)}
+.rooms-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rooms-grid .tile{margin:0}
+.rooms-grid .tile img{aspect-ratio:4/3;object-fit:cover;filter:none}
+@media (max-width:640px){.rooms-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rooms-grid .tile:last-child{grid-column:1/-1}}
 /* building */
 .build{padding-block:clamp(48px,7vw,88px);border-top:1px solid var(--rule)}
 .build-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,48px)}
@@ -446,7 +451,7 @@ footer{padding-block:24px 40px}
   <div class="wrap">
     <div class="sec-head">
       <h2 id="build-h">Building</h2>
-      <span class="label">3 projects</span>
+      <span class="label">4 projects</span>
     </div>
 
     <div class="build-grid">
@@ -467,6 +472,16 @@ footer{padding-block:24px 40px}
         </div>
         <p>A small studio built from the ground up: raised floor on blocks, stud walls, mono-pitch roof, then plywood sheathing with battens.</p>
       </div>
+    </div>
+
+    <div class="rooms build-proj">
+      <div class="label">Project · common rooms</div>
+      <div class="rooms-grid">
+        <button class="tile" data-full="img/room_lounge.jpg"><img loading="lazy" src="img/t_room_lounge.jpg" alt="Gallery lounge in a converted chapel: an L-shaped sofa and green leather armchairs around a round cable-drum table on a jute rug, lit by a lamp against a plaster arch, someone reading in an armchair"><div class="cap"><b>Gallery lounge</b></div></button>
+        <button class="tile" data-full="img/room_attic.jpg"><img loading="lazy" src="img/t_room_attic.jpg" alt="Attic snug with sofas and floor cushions gathered around a wood-burning stove, a rug on the floorboards and a lamp glowing by a round window"><div class="cap"><b>Attic snug</b></div></button>
+        <button class="tile" data-full="img/room_gathered.jpg"><img loading="lazy" src="img/t_room_gathered.jpg" alt="Overhead view of housemates sitting together on sofas and armchairs around a patterned rug in the evening"><div class="cap"><b>In use</b></div></button>
+      </div>
+      <p>Rearranged and furnished the shared spaces of a converted chapel, so people actually wanted to sit and spend time in them.</p>
     </div>
 
     <div class="shower">
